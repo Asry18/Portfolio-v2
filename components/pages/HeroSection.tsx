@@ -110,7 +110,7 @@ export default function HeroSection() {
 							transition={{ duration: 0.6, delay: 1 }}
 							className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
 						>
-							<a href="/public/Resume.pdf" download>
+							<a href="/Resume.pdf" download>
 								<Button
 									size="lg"
 									className="bg-black text-white hover:bg-purple-600 transition-colors duration-300"
